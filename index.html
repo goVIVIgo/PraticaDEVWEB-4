@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pokédex</h1>
+        <p>Digite o nome ou o número de um Pokémon.</p>
+        
+        <div class="search-box">
+            <input type="text" id="pokemon-input" placeholder="Ex: dragonite ou 149">
+            <button id="search-button">Buscar</button>
+        </div>
+
+        <div id="result-container" class="hide">
+            </div>
+
+        <div id="error-container" class="hide">
+            <p>Pokémon não encontrado. Verifique o nome ou número e tente novamente.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
